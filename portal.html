@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Entry Portal</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        .container { max-width: 500px; margin: auto; padding: 2em; border: 1px solid #ccc; border-radius: 5px; }
+        input[type="text"], input[type="password"], input[type="email"] { width: 100%; padding: 8px; margin-bottom: 1em; box-sizing: border-box; }
+        button { padding: 10px 15px; background-color: #007BFF; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+
+    <!-- Login Form -->
+    <div id="login-page" class="container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <!-- Data Entry Form (Hidden by default) -->
+    <div id="data-entry-page" class="container" style="display:none;">
+        <h2>Enter Data</h2>
+        <p id="status-message"></p>
+        <form id="dataForm">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName">
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city">
+            <button type="submit">Submit Data</button>
+            <button type="button" id="nextEntryBtn">Next Entry</button>
+        </form>
+    </div>
+
+    <script>
+        // Simple JavaScript to simulate login and form submission
+        const loginPage = document.getElementById('login-page');
+        const dataPage = document.getElementById('data-entry-page');
+        const statusMessage = document.getElementById('status-message');
+
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            if (user === 'testuser' && pass === 'password123') {
+                loginPage.style.display = 'none';
+                dataPage.style.display = 'block';
+                statusMessage.textContent = 'Login successful! Please enter data.';
+                statusMessage.className = 'success';
+            } else {
+                statusMessage.textContent = 'Login failed! Please check credentials.';
+                statusMessage.className = 'error';
+            }
+        });
+
+        document.getElementById('dataForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            statusMessage.textContent = 'Data submitted successfully!';
+            statusMessage.className = 'success';
+            document.getElementById('dataForm').reset();
+        });
+
+        document.getElementById('nextEntryBtn').addEventListener('click', function() {
+            statusMessage.textContent = 'Ready for the next entry.';
+            statusMessage.className = '';
+            document.getElementById('dataForm').reset();
+        });
+    </script>
+</body>
+</html>

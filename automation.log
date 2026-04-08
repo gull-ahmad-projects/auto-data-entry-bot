@@ -1,0 +1,128 @@
+2026-04-04 18:40:37,393 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-04 18:40:37,394 - INFO - ====== WebDriver manager ======
+2026-04-04 18:40:39,154 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-04 18:40:39,881 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-04 18:40:40,501 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-04 18:40:41,913 - INFO - WebDriver version 146.0.7680.165 selected
+2026-04-04 18:40:41,923 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.165/win32/chromedriver-win32.zip
+2026-04-04 18:40:41,924 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.165/win32/chromedriver-win32.zip
+2026-04-04 18:40:42,622 - INFO - Driver downloading response is 200
+2026-04-04 18:40:56,593 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-04 18:40:57,406 - INFO - Driver has been saved in cache [C:\Users\TOSHIBA\.wdm\drivers\chromedriver\win64\146.0.7680.165]
+2026-04-04 18:41:04,035 - INFO - Opening website: file:///D:/Scraping/portal.html
+2026-04-04 18:41:04,272 - INFO - Entering login credentials...
+2026-04-04 18:41:04,864 - INFO - Login successful!
+2026-04-04 18:41:04,868 - INFO - Processing data for: Ali Khan
+2026-04-04 18:41:05,464 - INFO - Successfully submitted data for Ali.
+2026-04-04 18:41:10,546 - INFO - Processing data for: Sara Ahmed
+2026-04-04 18:41:10,957 - INFO - Successfully submitted data for Sara.
+2026-04-04 18:41:16,015 - INFO - Processing data for: Usman Sheikh
+2026-04-04 18:41:16,513 - INFO - Successfully submitted data for Usman.
+2026-04-04 18:41:21,587 - INFO - Processing data for: Fatima Noor
+2026-04-04 18:41:22,064 - INFO - Successfully submitted data for Fatima.
+2026-04-04 18:41:27,129 - INFO - All data entries have been processed.
+2026-04-04 18:41:27,129 - INFO - Closing the browser.
+2026-04-04 18:45:50,003 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-04 18:45:50,004 - INFO - ====== WebDriver manager ======
+2026-04-04 18:45:51,297 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-04 18:45:51,920 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-04 18:45:52,511 - INFO - Driver [C:\Users\TOSHIBA\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-04 18:45:54,138 - INFO - Opening website: file:///D:/Scraping/portal.html
+2026-04-04 18:45:54,342 - INFO - Entering login credentials...
+2026-04-04 18:45:54,688 - INFO - Login successful!
+2026-04-04 18:45:54,689 - INFO - Processing data for: Ali Khan
+2026-04-04 18:45:55,176 - INFO - Successfully submitted data for Ali.
+2026-04-04 18:46:03,257 - INFO - Processing data for: Sara Ahmed
+2026-04-04 18:46:03,678 - INFO - Successfully submitted data for Sara.
+2026-04-04 18:46:11,733 - INFO - Processing data for: Usman Sheikh
+2026-04-04 18:46:12,204 - INFO - Successfully submitted data for Usman.
+2026-04-04 18:46:20,274 - INFO - Processing data for: Fatima Noor
+2026-04-04 18:46:20,712 - INFO - Successfully submitted data for Fatima.
+2026-04-04 18:46:28,779 - INFO - All data entries have been processed.
+2026-04-04 18:46:28,779 - INFO - Closing the browser.
+2026-04-08 13:39:36,134 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-08 13:39:36,135 - INFO - ====== WebDriver manager ======
+2026-04-08 13:39:37,410 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:39:38,546 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:39:39,471 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:39:41,212 - INFO - WebDriver version 146.0.7680.165 selected
+2026-04-08 13:39:41,226 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.165/win32/chromedriver-win32.zip
+2026-04-08 13:39:41,226 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.165/win32/chromedriver-win32.zip
+2026-04-08 13:39:42,088 - INFO - Driver downloading response is 200
+2026-04-08 13:39:56,140 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:39:57,119 - INFO - Driver has been saved in cache [C:\Users\TOSHIBA\.wdm\drivers\chromedriver\win64\146.0.7680.165]
+2026-04-08 13:40:04,096 - INFO - Opening website: file:///D:/Scraping/portal.html
+2026-04-08 13:40:04,326 - INFO - Entering login credentials...
+2026-04-08 13:40:05,021 - INFO - Login successful!
+2026-04-08 13:40:05,026 - INFO - Processing data for: Ali Khan
+2026-04-08 13:40:05,569 - INFO - Successfully submitted data for Ali.
+2026-04-08 13:40:10,719 - INFO - Processing data for: Sara Ahmed
+2026-04-08 13:40:11,279 - INFO - Successfully submitted data for Sara.
+2026-04-08 13:40:16,446 - INFO - Processing data for: Usman Sheikh
+2026-04-08 13:40:16,972 - INFO - Successfully submitted data for Usman.
+2026-04-08 13:40:22,295 - INFO - Processing data for: Fatima Noor
+2026-04-08 13:40:22,864 - INFO - Successfully submitted data for Fatima.
+2026-04-08 13:40:28,212 - INFO - All data entries have been processed.
+2026-04-08 13:40:28,214 - INFO - Closing the browser.
+2026-04-08 13:46:07,035 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-08 13:46:07,037 - INFO - ====== WebDriver manager ======
+2026-04-08 13:46:09,135 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:46:39,683 - ERROR - A critical error occurred in the main process: Could not reach host. Are you offline?
+2026-04-08 13:47:21,139 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-08 13:47:21,140 - INFO - ====== WebDriver manager ======
+2026-04-08 13:47:23,456 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:48:05,573 - ERROR - A critical error occurred in the main process: Could not reach host. Are you offline?
+2026-04-08 13:53:09,892 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-08 13:53:09,892 - INFO - ====== WebDriver manager ======
+2026-04-08 13:53:11,322 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:53:12,173 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:53:12,902 - INFO - Driver [C:\Users\TOSHIBA\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-08 13:53:15,200 - INFO - Opening website: file:///D:/Scraping/portal.html
+2026-04-08 13:53:15,761 - INFO - Entering login credentials...
+2026-04-08 13:53:16,308 - INFO - Login successful!
+2026-04-08 13:53:16,309 - INFO - Processing data for: Ali Khan
+2026-04-08 13:53:16,884 - INFO - Successfully submitted data for Ali.
+2026-04-08 13:53:21,995 - INFO - Processing data for: Sara Ahmed
+2026-04-08 13:53:22,555 - INFO - Successfully submitted data for Sara.
+2026-04-08 13:53:27,638 - INFO - Processing data for: Usman Sheikh
+2026-04-08 13:53:28,241 - INFO - Successfully submitted data for Usman.
+2026-04-08 13:53:33,337 - INFO - Processing data for: Fatima Noor
+2026-04-08 13:53:34,204 - INFO - Successfully submitted data for Fatima.
+2026-04-08 13:53:39,302 - INFO - All data entries have been processed.
+2026-04-08 13:53:39,303 - INFO - Closing the browser.
+2026-04-08 13:54:23,380 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-08 13:54:23,381 - INFO - ====== WebDriver manager ======
+2026-04-08 13:54:24,708 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:54:25,428 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:54:26,079 - INFO - Driver [C:\Users\TOSHIBA\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-08 13:54:27,677 - INFO - Opening website: file:///D:/Scraping/portal.html
+2026-04-08 13:54:27,931 - INFO - Entering login credentials...
+2026-04-08 13:54:28,302 - INFO - Login successful!
+2026-04-08 13:54:28,303 - INFO - Processing data for: Ali Khan
+2026-04-08 13:54:28,767 - INFO - Successfully submitted data for Ali.
+2026-04-08 13:54:33,865 - INFO - Processing data for: Sara Ahmed
+2026-04-08 13:54:34,296 - INFO - Successfully submitted data for Sara.
+2026-04-08 13:54:39,350 - INFO - Processing data for: Usman Sheikh
+2026-04-08 13:54:39,912 - INFO - Successfully submitted data for Usman.
+2026-04-08 13:54:44,989 - INFO - Processing data for: Fatima Noor
+2026-04-08 13:54:45,448 - INFO - Successfully submitted data for Fatima.
+2026-04-08 13:54:50,514 - INFO - All data entries have been processed.
+2026-04-08 13:54:50,515 - INFO - Closing the browser.
+2026-04-08 13:55:04,755 - INFO - Successfully read 4 rows from data.xlsx
+2026-04-08 13:55:04,756 - INFO - ====== WebDriver manager ======
+2026-04-08 13:55:05,856 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:55:06,461 - INFO - Get LATEST chromedriver version for google-chrome
+2026-04-08 13:55:07,052 - INFO - Driver [C:\Users\TOSHIBA\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-08 13:55:08,557 - INFO - Opening website: file:///D:/Scraping/portal.html
+2026-04-08 13:55:08,761 - INFO - Entering login credentials...
+2026-04-08 13:55:09,262 - INFO - Login successful!
+2026-04-08 13:55:09,263 - INFO - Processing data for: Ali Khan
+2026-04-08 13:55:09,736 - INFO - Successfully submitted data for Ali.
+2026-04-08 13:55:14,838 - INFO - Processing data for: Sara Ahmed
+2026-04-08 13:55:15,428 - INFO - Successfully submitted data for Sara.
+2026-04-08 13:55:20,509 - INFO - Processing data for: Usman Sheikh
+2026-04-08 13:55:21,196 - INFO - Successfully submitted data for Usman.
+2026-04-08 13:55:26,274 - INFO - Processing data for: Fatima Noor
+2026-04-08 13:55:26,873 - INFO - Successfully submitted data for Fatima.
+2026-04-08 13:55:31,968 - INFO - All data entries have been processed.
+2026-04-08 13:55:31,969 - INFO - Closing the browser.
